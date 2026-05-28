@@ -1,0 +1,24 @@
+# Build output
+build/
+cpktool
+cpktool.exe
+cpktool-arm64
+cpktool-*.exe
+
+# Common extract output directories
+output/
+out/
+
+# Editor/OS artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+backup/
+
+# Clangd
+compile_commands.json
+.clangd/
